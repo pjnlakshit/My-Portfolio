@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #0b192c;
+    color: #ffffff;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+
+  :focus-visible {
+    outline: 2px solid #00bfa6;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  .glass-dark {
+    background: linear-gradient(
+      145deg,
+      rgba(25, 55, 109, 0.32),
+      rgba(11, 25, 44, 0.62)
+    );
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-light {
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(11, 25, 44, 0.08);
+  }
+
+  .text-gradient-teal {
+    color: #ffffff;
+    background-image: linear-gradient(120deg, #ffffff 0%, #c8fff6 48%, #00bfa6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .blueprint-surface-dark {
+    background-image:
+      linear-gradient(to right, rgba(0, 191, 166, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 191, 166, 0.055) 1px, transparent 1px),
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+  }
+
+  .blueprint-surface-light {
+    background-image:
+      linear-gradient(to right, rgba(11, 25, 44, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(11, 25, 44, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b192c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #19376d;
+  border-radius: 999px;
+  border: 2px solid #0b192c;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00bfa6;
+}
